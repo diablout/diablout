@@ -4,6 +4,8 @@
 
 ### [Download Diablout for Windows](https://github.com/diablout/diablout/releases/latest)
 
+Found a bug, have an idea or looking for someone to play with? [Join the Diablout Discord](https://discord.gg/YOUR_INVITE).
+
 ![Diablout gameplay: real-time combat in a ruined post-apocalyptic town](diablout-gameplay.gif)
 
 ## The story so far
