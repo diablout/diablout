@@ -1,6 +1,6 @@
 # Diablout - free post-apocalyptic action survival game for Windows
 
-**Diablout** is a free post-apocalyptic action survival game with real-time combat on a hex map. Fight mutants in a ruined desert town and in the caves below it, trade with survivors, and play solo or in co-op with friends. It is inspired by classic isometric games such as Fallout and Diablo, and it runs on its own small engine written from scratch in C.
+**Diablout** is a free post-apocalyptic action survival game with real-time combat on a hex map. Fight mutants in a ruined desert town and in the caves below it, trade with survivors, and play solo or in co-op with friends. Runs on its own small engine written from scratch in C.
 
 ### [Download Diablout for Windows](https://github.com/diablout/diablout/releases/latest)
 
@@ -10,9 +10,7 @@ Found a bug, have an idea or looking for someone to play with? [Join the Diablou
 
 ## The story so far
 
-Evil did not stop at the caves. It climbed up the ladder and followed the road into town.
-
-People used to live here. Now there are only cracked streets, wire fences and ruined houses, with old tires, bottles and trash where their lives used to be. A few survivors still trade ammo, armor and medkits. Load your gun, bring a friend if you still have one, and see what is left.
+Evil did not stop at the caves. It climbed up the ladder and followed the road into town. People used to live here. Now there are only cracked streets, wire fences and ruined houses, with old tires, bottles and trash where their lives used to be. A few survivors still trade ammo, armor and medkits. Load your gun, bring a friend if you still have one, and see what is left.
 
 ## Features
 
@@ -76,9 +74,6 @@ Yes, you can play alone in your own world.
 
 **Is the source code available?**
 No, this repository contains only the game download and information about it.
-
-**Is it connected to Fallout or Diablo?**
-No. Diablout is an independent game and is not affiliated with or endorsed by the owners of those games.
 
 ## Feedback
 
