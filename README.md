@@ -1,6 +1,8 @@
 # Diablout - free post-apocalyptic action survival game for Windows
 
-**Diablout** is a free post-apocalyptic action survival game with real-time combat on a hex map. Fight mutants in a ruined desert town and in the caves below it, trade with survivors, and play solo or in co-op with friends. Runs on its own small engine written from scratch in C.
+Summer, 1945. In the New Mexico desert, at a place called Jornada del Muerto, the first atomic bomb turned the sand to glass, and something in the wasteland began to change.
+
+**Diablout** is a free post-nuclear action survival game with real-time combat on a hex map, set in the world that came after. Fight mutants in a ruined desert town and in the caves below it, trade with survivors, and play solo or online with friends. Runs on its own small engine written from scratch in C.
 
 ### [Download Diablout for Windows](https://github.com/diablout/diablout/releases/latest)
 
@@ -10,7 +12,7 @@ Found a bug, have an idea or looking for someone to play with? [Join the Diablou
 
 ## The story so far
 
-Evil did not stop at the caves. It climbed up the ladder and followed the road into town. People used to live here. Now there are only cracked streets, wire fences and ruined houses, with old tires, bottles and trash where their lives used to be. A few survivors still trade ammo, armor and medkits. Load your gun, bring a friend if you still have one, and see what is left.
+The bomb was only the beginning. Radiation changed everything it touched. The cattle grew horns, stood up and learned to throw javelins, and they still herd what is left of their kind. The women who were trapped in the caves never found their way out. They have wings now, and four arms. People used to live here. Now there are only cracked streets, wire fences and ruined houses, with old tires, bottles and trash where their lives used to be. A few survivors still trade ammo, armor and medkits. Load your gun, bring a friend if you still have one, and see what is left.
 
 ## Features
 
@@ -21,7 +23,7 @@ Evil did not stop at the caves. It climbed up the ladder and followed the road i
 - Hunting mutated creatures for meat, hide and acid
 - Trading with survivors for ammo, shield repairs and health
 - A dog that becomes your companion if you feed it
-- Single player, or online co-op in a world hosted by you or a friend
+- Single player, a free multiplayer server, or a world hosted by you or a friend
 - Keyboard and mouse, or gamepad
 
 ## Screenshots
@@ -45,18 +47,20 @@ There is no installer. You need Windows and a graphics card with OpenGL 3.3.
 | Action | Keyboard and mouse | Gamepad |
 |---|---|---|
 | Move | WASD | Left stick |
-| Aim | Arrow keys | Right stick |
+| Aim / move in menu | Arrow keys | Right stick |
 | Run | Shift | A |
 | Attack | Space / R or left / right mouse button | LT / RT |
-| Change weapon | Q / E | LB / RB |
+| Change weapon | Q / E or mouse wheel | LB / RB |
 | Interact | F | X |
 | Confirm | Enter | Y |
 | Menu | Esc / I | Start |
 | Chat | T | - |
 
-## Play with friends
+## Multiplayer
 
-Running `DIABLOUT.exe` starts your own world, and other players can join it. To join someone else, run:
+To play online, open the menu (Esc) and choose **OFFICIAL SERVER**. You need the latest version of the game. Up to 64 players can be connected at once.
+
+You can also play in your own world: just run `DIABLOUT.exe` and other players can join you. To join someone else, run:
 
 ```
 DIABLOUT.exe IP:PORT
@@ -81,6 +85,6 @@ Found a bug or have an idea? [Open an issue](https://github.com/diablout/diablou
 
 ## Credits
 
-Special thanks to character animator A. Berezin for kindly lending the assets.
+All assets were created by us, including the horned and winged mutants, with the exception of the other critters. Their current animations are free assets, kindly lent by A. Berezin, and we are gradually replacing them with ours. Thank you! We highly recommend checking out his upcoming game.
 
 © 2026 DIABLOUT. Provided free of charge, as is, without warranty of any kind.
