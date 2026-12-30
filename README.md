@@ -4,15 +4,9 @@ Summer, 1945. In the New Mexico desert, at a place called Jornada del Muerto, th
 
 **Diablout** is a free post-nuclear action survival game with real-time combat on a hex map, set in the world that came after. Fight mutants in a ruined desert town and in the caves below it, trade with survivors, and play solo or online with friends. Runs on its own small engine written from scratch in C.
 
-### [Download Diablout for Windows](https://github.com/diablout/diablout/releases/latest)
-
-Found a bug, have an idea or looking for someone to play with? [Join the Diablout Discord](https://discord.gg/zzqc3eYeJ4). Check the [YouTube](https://www.youtube.com/@DIABLOUT_GAME?sub_confirmation=1).
+Check the [YouTube](https://www.youtube.com/@DIABLOUT_GAME?sub_confirmation=1).
 
 ![Diablout gameplay: real-time combat in a ruined post-apocalyptic town](diablout-gameplay.gif)
-
-## The story so far
-
-The bomb was only the beginning. Radiation changed everything it touched. The cattle grew horns, stood up and learned to throw javelins, and they still herd what is left of their kind. The women who were trapped in the caves never found their way out. They have wings now, and four arms. People used to live here. Now there are only cracked streets, wire fences and ruined houses, with old tires, bottles and trash where their lives used to be. A few survivors still trade ammo, armor and medkits. Load your gun, bring a friend if you still have one, and see what is left.
 
 ## Features
 
@@ -35,10 +29,6 @@ The bomb was only the beginning. Radiation changed everything it touched. The ca
 ![Large battle against mutated creatures in the wasteland](diablout-battle.jpg)
 
 ## How to install
-
-1. Download the ZIP file from the [latest release](https://github.com/diablout/diablout/releases/latest).
-2. Extract the whole ZIP into a folder.
-3. Run `DIABLOUT.exe`.
 
 There is no installer. You need Windows and a graphics card with OpenGL 3.3.
 
@@ -77,14 +67,10 @@ Yes, it is free to download and play.
 Yes, you can play alone in your own world.
 
 **Is the source code available?**
-No, this repository contains only the game download and information about it.
-
-## Feedback
-
-Found a bug or have an idea? [Open an issue](https://github.com/diablout/diablout/issues).
+No, this repository contains only description.
 
 ## Credits
 
-All assets were created by us, including the horned and winged mutants, with the exception of the other critters. Their current animations are free assets, kindly lent by A. Berezin, and we are gradually replacing them with ours. Thank you! We highly recommend checking out his upcoming game.
+All assets were created by us, including new 2 mutants, with the exception of the other critters. Their current animations are free assets, kindly lent by A. Berezin, and we are gradually replacing them with ours. Thank you! We highly recommend checking out his upcoming game.
 
 © 2026 DIABLOUT. Provided free of charge, as is, without warranty of any kind.
