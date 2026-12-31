@@ -48,7 +48,7 @@ There is no installer. You need Windows and a graphics card with OpenGL 3.3.
 
 ## Multiplayer
 
-To play online, open the menu (Esc) and choose **OFFICIAL SERVER**. You need the latest version of the game. Up to 64 players can be connected at once.
+To play online, open the menu (Esc) and choose **OFFICIAL SERVER**. You need the latest version of the game. Up to 666 players can be connected at once.
 
 You can also play in your own world: just run `DIABLOUT.exe` and other players can join you. To join someone else, run:
 
@@ -56,12 +56,12 @@ You can also play in your own world: just run `DIABLOUT.exe` and other players c
 DIABLOUT.exe IP:PORT
 ```
 
-The default port is 7777 (UDP). If you host behind a router, forward that port and allow the game through your firewall.
+The default port is 6666 (UDP). If you host behind a router, forward that port and allow the game through your firewall.
 
 ## FAQ
 
 **Is Diablout free?**
-Yes, it is free to download and play.
+Yes, it is free. Check the [YouTube](https://www.youtube.com/@DIABLOUT_GAME?sub_confirmation=1).
 
 **Can I play it offline?**
 Yes, you can play alone in your own world.
@@ -71,6 +71,6 @@ No, this repository contains only description.
 
 ## Credits
 
-All assets were created by us, including new 2 mutants, with the exception of the other critters. Their current animations are free assets, kindly lent by A. Berezin, and we are gradually replacing them with ours. Thank you! We highly recommend checking out his upcoming game.
+Disclaimer: This game is an unofficial, non-commercial fan project and parody. It is created solely for artistic and entertainment purposes. All assets were created by us, including new 2 mutants, with the exception of the other critters. Their current animations are free assets, kindly lent by A. Berezin, and we are gradually replacing them with ours. Thank you! We highly recommend checking out his upcoming game.
 
 © 2026 DIABLOUT. Provided free of charge, as is, without warranty of any kind.
